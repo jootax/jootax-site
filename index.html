@@ -109,6 +109,19 @@ dialog.lb button{position:absolute;top:6px;right:6px;width:40px;height:40px;bord
 .info th{width:6.5em;font-weight:500;color:var(--sub)}
 .info a{color:var(--blue2);font-weight:600}
 .nw{white-space:nowrap}
+.why{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.why li{padding:18px 0;border-bottom:1px solid var(--line)}
+.why b{display:block;color:var(--blue2);font-size:14px;letter-spacing:.06em;margin-bottom:4px}
+.why h3{margin-bottom:4px} .why p{margin:0;font-size:15px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:16px 28px 16px 0;font-weight:600;color:var(--ink);list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:20px;color:var(--blue2)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 0 16px;margin:0;font-size:15px}
+.b.big{flex-direction:row;gap:10px} .b.big span{display:flex;flex-direction:column;line-height:1.2;text-align:left} .b.big small{font-weight:500;font-size:13px;opacity:.9}
+.mapbox{border:1px solid var(--line);margin-bottom:28px;background:#eee}
+.mapbox iframe{display:block;width:100%;height:clamp(260px,38vw,400px);border:0}
 /* footer */
 footer{border-top:1px solid var(--line);padding:32px 0 40px;font-size:13px;color:var(--sub)}
 footer p{margin:0 0 4px;max-width:none}
@@ -121,7 +134,8 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  .hero .wrap,.ab,.ct{grid-template-columns:minmax(0,1fr)}
  .svc th{width:auto;display:block;padding-bottom:2px;border:0} .svc td{display:block;padding-top:0} .svc tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .svc th,.svc td{border-bottom:0}
  .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--bg);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
- .bar .in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:6px} .bar .b{min-height:46px;padding:0 6px;font-size:14px}
+ .bar .in{display:grid;grid-template-columns:2.4fr 1fr;gap:6px} .bar .b{min-height:56px;padding:0 8px;font-size:15px}
+ .why{grid-template-columns:minmax(0,1fr)}
  footer{padding-bottom:96px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -132,14 +146,14 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  <div class="wrap nav">
   <a class="logo" href="#top">세무사주은영사무소</a>
   <nav class="menu" aria-label="주요 메뉴">
-   <a href="#cases">상담 사례</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#contact">오시는 길</a>
+   <a href="#cases">상담 사례</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#faq">자주 묻는 질문</a><a href="#contact">오시는 길</a>
    <a class="tel-s" href="tel:031-339-3012">031-339-3012</a>
   </nav>
   <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
  </div>
 </header>
 <nav class="drawer" id="drawer" aria-label="모바일 메뉴">
- <a href="#cases">상담 사례</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#contact">오시는 길</a><a href="https://pf.kakao.com/_xbUcQG">카카오톡 채널</a>
+ <a href="#cases">상담 사례</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#faq">자주 묻는 질문</a><a href="#contact">오시는 길</a><a href="https://pf.kakao.com/_xbUcQG">카카오톡 채널</a>
 </nav>
 
 <main id="top">
@@ -183,7 +197,19 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section class="alt" id="services">
+<section class="alt" id="why">
+ <div class="wrap">
+  <h2>이런 점을 약속드립니다</h2>
+  <ol class="why">
+   <li><b>01</b><h3>대표 세무사가 직접 상담합니다</h3><p>첫 상담부터 신고까지 주은영 세무사가 직접 듣고 답합니다.</p></li>
+   <li><b>02</b><h3>회사마다 다르게 봅니다</h3><p>업종과 규모, 성장 단계에 맞춰 기장과 세액공제, 법인전환을 챙깁니다.</p></li>
+   <li><b>03</b><h3>신고로 끝내지 않습니다</h3><p>부당하다고 판단되는 세금은 근거를 찾아 끝까지 다툽니다.</p></li>
+   <li><b>04</b><h3>주말에도 상담합니다</h3><p>평일에 시간이 어려우시면 미리 연락 주세요. 주말에도 상담합니다.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="services">
  <div class="wrap">
   <h2>업무 안내</h2>
   <p>같은 법인세라도 업종과 규모, 성장 단계에 따라 답이 다릅니다. 회사의 상황을 먼저 듣고, 기장부터 세액공제, 법인전환까지 그 회사에 맞게 챙깁니다.</p>
@@ -192,7 +218,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section id="about">
+<section class="alt" id="about">
  <div class="wrap">
   <h2>세무사 소개</h2>
   <div class="ab">
@@ -224,7 +250,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section class="alt" id="honors">
+<section id="honors">
  <div class="wrap">
   <h2>위촉장 · 표창장</h2>
   <div class="gal" id="gal">
@@ -243,9 +269,24 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
+<section class="alt" id="faq">
+ <div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <div class="faq">
+   <details><summary>상담 비용은 얼마인가요?</summary><p>상담료는 10만원(부가세 별도)입니다. 신고·기장 수수료는 업무 안내 아래의 기본 수수료를 참고해 주세요.</p></details>
+   <details><summary>주말에도 상담할 수 있나요?</summary><p>네. 전화나 카카오톡으로 미리 연락 주시면 주말에도 상담합니다.</p></details>
+   <details><summary>지금 다른 세무사무소에 맡기고 있는데 옮길 수 있나요?</summary><p>네, 언제든 옮기실 수 있습니다. 필요한 자료와 넘겨받는 절차를 상담 때 안내해 드립니다.</p></details>
+   <details><summary>상담하러 갈 때 무엇을 준비하면 되나요?</summary><p>고지서나 안내문, 사업자등록증, 최근 신고서가 있으면 가져와 주세요. 없으셔도 상황을 듣고 필요한 서류를 알려 드립니다.</p></details>
+   <details><summary>상속세·증여세 신고 기한은 언제까지인가요?</summary><p>상속세는 상속개시일이 속한 달의 말일부터 6개월 이내, 증여세는 증여받은 날이 속한 달의 말일부터 3개월 이내에 신고해야 합니다. 상속인이 외국에 주소를 둔 경우 등은 기한이 다를 수 있으니 상담으로 확인해 주세요.</p></details>
+   <details><summary>주차할 수 있나요?</summary><p>건물 주차장을 무료로 이용하실 수 있고, 원하시면 주차타워 주차도 지원해 드립니다.</p></details>
+  </div>
+ </div>
+</section>
+
 <section id="contact">
  <div class="wrap">
   <h2>오시는 길 · 상담 문의</h2>
+  <div class="mapbox"><iframe title="세무사주은영사무소 위치 지도" src="https://www.google.com/maps?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EB%AA%85%EC%A7%80%EB%A1%9C60%EB%B2%88%EA%B8%B8%208-4%20%EB%B2%A0%EB%A5%B4%EB%89%B4%EC%8A%A4%ED%80%98%EC%96%B4&amp;hl=ko&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   <div class="ct">
    <div>
     <p class="addr">경기도 용인시 처인구 명지로60번길 8-4<br>베르뉴스퀘어 6층 602호</p>
@@ -288,9 +329,8 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
 </footer>
 
 <nav class="bar" aria-label="빠른 상담"><div class="in">
- <a class="b blue" href="tel:031-339-3012">전화 상담</a>
+ <a class="b blue big" href="tel:031-339-3012"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>세무사 직접 상담<small>031-339-3012</small></span></a>
  <a class="b line" href="https://pf.kakao.com/_xbUcQG/chat">카카오톡</a>
- <a class="b line" href="mailto:ey@jootax.com">이메일</a>
 </div></nav>
 
 <dialog class="lb" id="lb"><button type="button" id="lbx" aria-label="닫기">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
