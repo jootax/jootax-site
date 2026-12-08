@@ -122,7 +122,8 @@ dialog.lb button{position:absolute;top:6px;right:6px;width:40px;height:40px;bord
 .b.big{flex-direction:row;gap:10px} .b.big span{display:flex;flex-direction:column;line-height:1.2;text-align:left} .b.big small{font-weight:500;font-size:13px;opacity:.9}
 .mapbox{border:1px solid var(--line);margin-bottom:28px;background:#eee}
 .mapbox iframe{display:block;width:100%;height:clamp(260px,38vw,400px);border:0}
-.rv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.rv{display:flex;gap:16px;margin-top:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+.rv blockquote{flex:0 0 calc(50% - 8px);scroll-snap-align:start}
 .rv blockquote{margin:0;background:#fff;border:1px solid var(--line);padding:20px 22px;font-size:15px}
 .rv .st{color:var(--blue);letter-spacing:2px;font-size:13px;margin:0 0 6px}
 .rv blockquote p{margin:0 0 10px}
@@ -145,7 +146,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  .svc th{width:auto;display:block;padding-bottom:2px;border:0} .svc td{display:block;padding-top:0} .svc tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .svc th,.svc td{border-bottom:0}
  .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--bg);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
  .bar .in{display:grid;grid-template-columns:2.4fr 1fr;gap:6px} .bar .b{min-height:56px;padding:0 8px;font-size:15px}
- .why,.rv{grid-template-columns:minmax(0,1fr)}
+ .why{grid-template-columns:minmax(0,1fr)} .rv blockquote{flex-basis:86%}
  footer{padding-bottom:96px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -220,7 +221,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  <div class="wrap">
   <h2>고객 후기</h2>
   <p class="small">네이버 플레이스에 고객분들이 직접 남겨 주신 리뷰를 그대로 옮겼습니다. 닉네임은 일부 가렸습니다.</p>
-  <div class="rv">
+  <div class="rv" id="rv" tabindex="0" aria-label="고객 후기 (옆으로 넘겨 보세요)">
    <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>세무상담 하려고 약속잡고 상담 두번 받았습니다<br>젊으신 세무사님이신데 궁금한 질문에 정확한 답을 주셔서 매우 도움이 많이 되었습니다.</p><footer>km**** · 2026.12.4 · 네이버 플레이스</footer></blockquote>
    <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>상속세 상담을 위해서 세군데 모바일 상담을 의뢰해보았는데 서울에 있는세무소와 비교해 답변을 가장 성실하게 해주셔서 선택항 방문 상담진행했습니다<br>일반인 기준으로 답뱐을 쉽고 자세히 해준점이 가장좋았어요!</p><footer>윤*97 · 2026.11.4 · 네이버 플레이스</footer></blockquote>
    <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>복잡한 상속세 상담때문에 갔는데 알기쉽고 친절하게 상담해주셨어요.</p><footer>뽀**1 · 2026.11.4 · 네이버 플레이스</footer></blockquote>
@@ -228,6 +229,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
    <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>부동산 매수,매도,상속 문제로 세금 고민이 많았는데 몇가지 경우의 수를 예로 들어주시고 향후 어떻게 대비해야할지 친절하게 알려주셔서 도움이 많이 되었습니다. 주은영 세무사님 적극 추천드리며 번창하시길 바랍니다~</p><footer>hh**7 · 2026.10.12 · 네이버 플레이스</footer></blockquote>
    <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>음식점 오픈전 상담받았는데<br>꼼꼼하고 세세하게 설명 잘 해주시네요</p><footer>용인***취 · 2026.8.18 · 네이버 플레이스</footer></blockquote>
   </div>
+  <div class="galnav"><button type="button" id="rprev" aria-label="이전 후기">←</button><button type="button" id="rnext" aria-label="다음 후기">→</button></div>
   <p class="review" style="margin-top:20px">리뷰 230건 전체 보기 · <a href="https://map.naver.com/p/search/%EC%84%B8%EB%AC%B4%EC%82%AC%EC%A3%BC%EC%9D%80%EC%98%81%EC%82%AC%EB%AC%B4%EC%86%8C" target="_blank" rel="noopener">네이버 플레이스</a></p>
  </div>
 </section>
@@ -381,6 +383,8 @@ const step=d=>g.scrollBy({left:d*(g.querySelector('.gi').offsetWidth+16),behavio
 document.getElementById('gprev').addEventListener('click',()=>step(-1));
 document.getElementById('gnext').addEventListener('click',()=>step(1));
 g.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
+const rv=document.getElementById('rv');const rs=d=>rv.scrollBy({left:d*(rv.querySelector('blockquote').offsetWidth+16),behavior:'smooth'});
+document.getElementById('rprev').addEventListener('click',()=>rs(-1));document.getElementById('rnext').addEventListener('click',()=>rs(1));
 const c=document.getElementById('cpy');
 c.addEventListener('click',async()=>{const t='경기도 용인시 처인구 명지로60번길 8-4 베르뉴스퀘어 6층 602호';try{await navigator.clipboard.writeText(t);c.textContent='복사됨';}catch(e){c.textContent='복사 실패';}setTimeout(()=>c.textContent='주소 복사',1800);});
 }</script>
