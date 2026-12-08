@@ -35,8 +35,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
 .logo{text-decoration:none;font-size:19px;font-weight:700;color:var(--ink)}
-.menu{display:flex;align-items:center;gap:22px;font-size:15px}
-.menu a{text-decoration:none;color:var(--body)}
+.menu{display:flex;align-items:center;gap:18px;font-size:15px}
+.menu a{text-decoration:none;color:var(--body);white-space:nowrap}
 .menu a:hover{color:var(--blue2);text-decoration:underline;text-underline-offset:4px}
 .menu .tel-s{font-weight:700;color:var(--ink)}
 .burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;width:44px;height:40px;cursor:pointer}
@@ -122,20 +122,25 @@ dialog.lb button{position:absolute;top:6px;right:6px;width:40px;height:40px;bord
 .b.big{flex-direction:row;gap:10px} .b.big span{display:flex;flex-direction:column;line-height:1.2;text-align:left} .b.big small{font-weight:500;font-size:13px;opacity:.9}
 .mapbox{border:1px solid var(--line);margin-bottom:28px;background:#eee}
 .mapbox iframe{display:block;width:100%;height:clamp(260px,38vw,400px);border:0}
+.rv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.rv blockquote{margin:0;background:#fff;border:1px solid var(--line);padding:20px 22px;font-size:15px}
+.rv .st{color:var(--blue);letter-spacing:2px;font-size:13px;margin:0 0 6px}
+.rv blockquote p{margin:0 0 10px}
+.rv footer{border:0;padding:0;font-size:13px;color:var(--sub)}
 /* footer */
 footer{border-top:1px solid var(--line);padding:32px 0 40px;font-size:13px;color:var(--sub)}
 footer p{margin:0 0 4px;max-width:none}
 footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--body)}
 .bar{display:none}
+@media(max-width:1080px){ .menu{display:none} .burger{display:block} .drawer.open{display:block;position:fixed;inset:65px 0 0;background:var(--bg);z-index:29;padding:8px max(5vw,20px);overflow:auto} .drawer a{display:block;padding:14px 2px;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px;color:var(--ink)} }
 @media(max-width:860px){
- .menu{display:none} .burger{display:block}
  .drawer.open{display:block;position:fixed;inset:65px 0 0;background:var(--bg);z-index:29;padding:8px max(5vw,20px);overflow:auto}
  .drawer a{display:block;padding:14px 2px;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px;color:var(--ink)}
  .hero .wrap,.ab,.ct{grid-template-columns:minmax(0,1fr)}
  .svc th{width:auto;display:block;padding-bottom:2px;border:0} .svc td{display:block;padding-top:0} .svc tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .svc th,.svc td{border-bottom:0}
  .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--bg);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
  .bar .in{display:grid;grid-template-columns:2.4fr 1fr;gap:6px} .bar .b{min-height:56px;padding:0 8px;font-size:15px}
- .why{grid-template-columns:minmax(0,1fr)}
+ .why,.rv{grid-template-columns:minmax(0,1fr)}
  footer{padding-bottom:96px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -146,14 +151,14 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  <div class="wrap nav">
   <a class="logo" href="#top">세무사주은영사무소</a>
   <nav class="menu" aria-label="주요 메뉴">
-   <a href="#cases">상담 사례</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#faq">자주 묻는 질문</a><a href="#contact">오시는 길</a>
+   <a href="#cases">상담 사례</a><a href="#reviews">고객 후기</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#faq">자주 묻는 질문</a><a href="#contact">오시는 길</a>
    <a class="tel-s" href="tel:031-339-3012">031-339-3012</a>
   </nav>
   <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
  </div>
 </header>
 <nav class="drawer" id="drawer" aria-label="모바일 메뉴">
- <a href="#cases">상담 사례</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#faq">자주 묻는 질문</a><a href="#contact">오시는 길</a><a href="https://pf.kakao.com/_xbUcQG">카카오톡 채널</a>
+ <a href="#cases">상담 사례</a><a href="#reviews">고객 후기</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#faq">자주 묻는 질문</a><a href="#contact">오시는 길</a><a href="https://pf.kakao.com/_xbUcQG">카카오톡 채널</a>
 </nav>
 
 <main id="top">
@@ -197,7 +202,23 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section class="alt" id="why">
+<section class="alt" id="reviews">
+ <div class="wrap">
+  <h2>고객 후기</h2>
+  <p class="small">네이버 플레이스에 고객분들이 직접 남겨 주신 리뷰를 그대로 옮겼습니다. 닉네임은 일부 가렸습니다.</p>
+  <div class="rv">
+   <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>세무상담 하려고 약속잡고 상담 두번 받았습니다<br>젊으신 세무사님이신데 궁금한 질문에 정확한 답을 주셔서 매우 도움이 많이 되었습니다.</p><footer>km**** · 2026.12.4 · 네이버 플레이스</footer></blockquote>
+   <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>상속세 상담을 위해서 세군데 모바일 상담을 의뢰해보았는데 서울에 있는세무소와 비교해 답변을 가장 성실하게 해주셔서 선택항 방문 상담진행했습니다<br>일반인 기준으로 답뱐을 쉽고 자세히 해준점이 가장좋았어요!</p><footer>윤*97 · 2026.11.4 · 네이버 플레이스</footer></blockquote>
+   <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>복잡한 상속세 상담때문에 갔는데 알기쉽고 친절하게 상담해주셨어요.</p><footer>뽀**1 · 2026.11.4 · 네이버 플레이스</footer></blockquote>
+   <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>인터넷 검색 후 전화상담을 먼저하고 방문했습니다.<br>전화로 말씀드린 내용을 바탕으로 사전에 꼼꼼하게 상담을 준비해주셨습니다. 준비해간 질문 모두 친절하고 자세하게 답변 주셨고 사전 준비하신 자료도 자세히 공유해주셨습니다. 상담 후 궁금했던 부분이 다 명확해졌습니다.</p><footer>ha*******94 · 2026.10.19 · 네이버 플레이스</footer></blockquote>
+   <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>부동산 매수,매도,상속 문제로 세금 고민이 많았는데 몇가지 경우의 수를 예로 들어주시고 향후 어떻게 대비해야할지 친절하게 알려주셔서 도움이 많이 되었습니다. 주은영 세무사님 적극 추천드리며 번창하시길 바랍니다~</p><footer>hh**7 · 2026.10.12 · 네이버 플레이스</footer></blockquote>
+   <blockquote><p class="st" aria-label="별점 5점">★★★★★</p><p>음식점 오픈전 상담받았는데<br>꼼꼼하고 세세하게 설명 잘 해주시네요</p><footer>용인***취 · 2026.8.18 · 네이버 플레이스</footer></blockquote>
+  </div>
+  <p class="review" style="margin-top:20px">리뷰 230건 전체 보기 · <a href="https://map.naver.com/p/search/%EC%84%B8%EB%AC%B4%EC%82%AC%EC%A3%BC%EC%9D%80%EC%98%81%EC%82%AC%EB%AC%B4%EC%86%8C" target="_blank" rel="noopener">네이버 플레이스</a></p>
+ </div>
+</section>
+
+<section id="why">
  <div class="wrap">
   <h2>이런 점을 약속드립니다</h2>
   <ol class="why">
@@ -209,7 +230,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section id="services">
+<section class="alt" id="services">
  <div class="wrap">
   <h2>업무 안내</h2>
   <p>같은 법인세라도 업종과 규모, 성장 단계에 따라 답이 다릅니다. 회사의 상황을 먼저 듣고, 기장부터 세액공제, 법인전환까지 그 회사에 맞게 챙깁니다.</p>
@@ -218,7 +239,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section class="alt" id="about">
+<section id="about">
  <div class="wrap">
   <h2>세무사 소개</h2>
   <div class="ab">
@@ -250,7 +271,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section id="honors">
+<section class="alt" id="honors">
  <div class="wrap">
   <h2>위촉장 · 표창장</h2>
   <div class="gal" id="gal">
@@ -269,7 +290,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section class="alt" id="faq">
+<section id="faq">
  <div class="wrap">
   <h2>자주 묻는 질문</h2>
   <div class="faq">
@@ -283,7 +304,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
  </div>
 </section>
 
-<section id="contact">
+<section class="alt" id="contact">
  <div class="wrap">
   <h2>오시는 길 · 상담 문의</h2>
   <div class="mapbox"><iframe title="세무사주은영사무소 위치 지도" src="https://www.google.com/maps?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC%20%EB%AA%85%EC%A7%80%EB%A1%9C60%EB%B2%88%EA%B8%B8%208-4%20%EB%B2%A0%EB%A5%B4%EB%89%B4%EC%8A%A4%ED%80%98%EC%96%B4&amp;hl=ko&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
