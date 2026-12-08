@@ -13,8 +13,6 @@
 <meta property="og:url" content="https://www.jootax.com/">
 <!-- 네이버 서치어드바이저 소유확인: 발급받은 content 값으로 교체 후 주석 해제 -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Noto+Serif+KR:wght@400;500;600;700&display=swap">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AccountingService","name":"세무사주은영사무소","url":"https://www.jootax.com/","email":"ey@jootax.com","telephone":"+82-31-339-3012","founder":{"@type":"Person","name":"주은영","jobTitle":"세무사"},"foundingDate":"2015-07","openingHours":["Mo-Th 09:00-18:00","Fr 09:00-16:00"],"address":{"@type":"PostalAddress","addressRegion":"경기도","addressLocality":"용인시 처인구","streetAddress":"명지로60번길 8-4 베르뉴스퀘어 6층 602호","addressCountry":"KR"},"sameAs":["https://pf.kakao.com/_xbUcQG","https://www.instagram.com/joo.tax","https://blog.naver.com/jootax1230"]}
 </script>
@@ -30,7 +28,7 @@ LAYOUT: 헤더 → 히어로 → 숫자 → 업무분야 → 세무사 → 위�
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;background:#0E1828;color:var(--body);font:16px/1.7 "Pretendard Variable",Pretendard,system-ui,sans-serif;overflow-x:clip;word-break:keep-all;padding-bottom:0}
+body{margin:0;background:var(--white);color:var(--body);font:16px/1.7 "Pretendard Variable",Pretendard,system-ui,sans-serif;overflow-x:clip;word-break:keep-all;padding-bottom:0}
 a{color:inherit}
 img{display:block;max-width:100%}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
@@ -235,49 +233,6 @@ footer{background:var(--bg);border-top:1px solid var(--line);padding:56px 0 120p
  .it:last-child:nth-child(odd){grid-column:auto}
  .fact div,.info div{grid-template-columns:minmax(0,1fr);gap:2px}
 }
-
-/* ===== THEME: dark editorial (navy + beige + dusty sky) ===== */
-:root{--navy:#0E1828;--navy2:#15233A;--sky:#9DBFD6;--serif:"Noto Serif KR",serif;--en:"Cormorant Garamond",serif}
-h1,h2,.case h3,.lead-card h3,.ab blockquote,.ab .name b{font-family:var(--serif);font-weight:600;letter-spacing:-.02em}
-h1{font-weight:700}
-.tel,.stat b,.case-flow .res strong,.steps li::before{font-family:var(--serif)}
-.tel{font-weight:600}.stat b{font-weight:500}
-.b,.sns a,.btn-k,.menu a{border-radius:2px!important}
-.fact,.stat,.case,.case-flow div,.lead-card,.sp,.it,.panel,.hc,.gi,.loc,.info,.steps li{border-radius:4px!important;box-shadow:none!important}
-.pill,.pill.sm{background:transparent!important;border:0!important;padding:0!important;border-radius:0;font-size:13px;letter-spacing:.22em;font-weight:700;color:var(--blue2)!important;gap:12px}
-.pill::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
-.script{font-family:var(--en);font-style:italic;font-weight:500;font-size:clamp(34px,5vw,58px);line-height:1;color:var(--sky);margin:0 0 6px}
-.eyebrow{font-family:var(--en);letter-spacing:.24em;font-size:13px;color:var(--sub);text-transform:uppercase;margin:0 0 4px}
-/* dark zones */
-header,.hero,section[aria-label="사무소 현황"],#cases,#about,#contact,footer,.bar,.drawer{--ink:#F3EEE6;--body:#C9CED6;--sub:#9AA3B0;--line:rgba(255,255,255,.12);--blue:#9DBFD6;--blue2:#B5D0E2;--blueL:rgba(157,191,214,.14);color:var(--body)}
-header{background:rgba(14,24,40,.96)!important;box-shadow:none!important}
-.hero{background:radial-gradient(120% 90% at 85% 0%,#1C2E4A 0%,var(--navy) 60%)!important;border-bottom:0}
-section[aria-label="사무소 현황"],#cases,#contact,footer{background:var(--navy)!important}
-#about{background:var(--navy2)!important}
-.bar{background:rgba(14,24,40,.96)!important}
-.drawer.open{background:var(--navy)!important}
-.prog{background:var(--sky)}
-.burger{background:transparent!important;border-color:var(--line)!important}
-.hero .fact,section[aria-label="사무소 현황"] .stat,#cases .case,#about .panel,#contact .loc,#contact .info{background:var(--navy2)!important;border-color:var(--line)!important}
-#about .panel{background:var(--navy)!important}
-#cases .case-flow div{background:rgba(255,255,255,.04)}
-#cases .case-flow .res{background:var(--sky)!important}
-#cases .case-flow .res b,#cases .case-flow .res p,#cases .case-flow .res strong{color:var(--navy)!important}
-header .b.blue,.hero .b.blue,#contact .b.blue,.bar .b.blue,.drawer .b.blue,.btn-k{background:var(--sky)!important;color:var(--navy)!important;box-shadow:none!important}
-.hero .b.line,#contact .b.line,.bar .b.line,.drawer .b.line,.hero .sns a,footer .sns a{background:transparent!important;color:var(--ink)!important;border-color:rgba(255,255,255,.3)!important}
-.lm i{border-radius:2px}
-#contact .info a{color:var(--sky)}
-footer .legal{color:var(--sub)}
-/* light zones (beige) */
-#services,#honors,#process{background:#F3ECE2!important}
-.lead-card{background:var(--navy)!important}
-.lead-card .pill{color:var(--sky)!important}
-.hc.main{background:var(--navy)!important;border-color:var(--navy)!important}
-.sp{background:#fff!important;border:1px solid var(--line)}
-.steps li{background:transparent!important;border:0!important;border-top:1px solid #1f2a36!important;padding:26px 4px!important}
-.steps li::before{content:counter(s,decimal-leading-zero)!important;font-size:46px!important;font-weight:400!important;color:var(--blue)!important;line-height:1;margin-bottom:14px!important;letter-spacing:0}
-.cb{background:linear-gradient(135deg,#3F6982,#4A7894 60%,#6F97AF)!important}
-.cb h2{font-family:var(--serif)}
 </style>
 </head>
 <body>
@@ -301,8 +256,6 @@ footer .legal{color:var(--sub)}
 <section class="hero">
  <div class="wrap">
   <div>
-   <p class="script">Joo Tax</p>
-   <p class="eyebrow">Tax Accountant · Since 2015</p>
    <h1>숫자 뒤의 사정까지<br>보는 세무 파트너</h1>
    <p class="lead">숫자는 정확하게, 마음은 편안하게.<br>기장부터 법인세, 상속·증여까지 10년 넘게 일해 온 세무사가 곁에서 직접 챙깁니다.</p>
    <a class="tel" href="tel:031-339-3012">031-339-3012</a>
