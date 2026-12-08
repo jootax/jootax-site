@@ -17,330 +17,196 @@
 {"@context":"https://schema.org","@type":"AccountingService","name":"세무사주은영사무소","url":"https://www.jootax.com/","email":"ey@jootax.com","telephone":"+82-31-339-3012","founder":{"@type":"Person","name":"주은영","jobTitle":"세무사"},"foundingDate":"2015-07","openingHours":["Mo-Th 09:00-18:00","Fr 09:00-16:00"],"address":{"@type":"PostalAddress","addressRegion":"경기도","addressLocality":"용인시 처인구","streetAddress":"명지로60번길 8-4 베르뉴스퀘어 6층 602호","addressCountry":"KR"},"sameAs":["https://pf.kakao.com/_xbUcQG","https://www.instagram.com/joo.tax","https://blog.naver.com/jootax1230"]}
 </script>
 <style>
-/*
-VOICE: 깔끔하고 믿음직한 현대적 세무 사무소. 굵은 고딕, 짧은 문장.
-IDEA: 사용자가 보낸 참고 사이트의 구조 — 흰 헤더+진행 바, 큰 전화번호, 알약 버튼, 블루 그라데이션 상담 배너, 하단 고정 버튼.
-PICTURE: 사진 없음(사용자 요청). 히어로는 큰 전화번호와 사무소 요약 카드.
-COLOUR/TYPE: 흰색·연한 블루그레이 #F1EAE0 바탕, 로열 블루 #4A7894 포인트, 짙은 남색 글씨 #111a2e. 카카오 노랑·네이버 초록은 해당 버튼만. Pretendard 800/700/400.
-LAYOUT: 헤더 → 히어로 → 숫자 → 업무분야 → 세무사 → 위촉·표창 → 절차 → 상담 배너 → 오시는 길 → 푸터 사이트맵 → 하단 고정 버튼.
-*/
-:root{color-scheme:light;--bg:#F1EAE0;--white:#FAF7F2;--ink:#1f2a36;--body:#3d4148;--sub:#655F57;--line:#E6DDD0;--blue:#4A7894;--blue2:#3F6982;--blueL:#E3ECF1}
+:root{--bg:#FAF7F2;--alt:#F2ECE3;--ink:#1f2a36;--body:#3d4148;--sub:#655F57;--line:#E2D8CA;--blue:#4A7894;--blue2:#3F6982}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;background:var(--white);color:var(--body);font:16px/1.7 "Pretendard Variable",Pretendard,system-ui,sans-serif;overflow-x:clip;word-break:keep-all;padding-bottom:0}
-a{color:inherit}
-img{display:block;max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
-.band{padding:clamp(64px,9vw,112px) 0}
-.band.gray{background:var(--bg)}
-h1,h2,h3{margin:0;color:var(--ink);text-wrap:balance;letter-spacing:-.03em}
-h1{font-size:clamp(34px,5vw,56px);line-height:1.2;font-weight:800}
-h2{font-size:clamp(28px,3.4vw,40px);line-height:1.3;font-weight:800}
-h3{font-size:19px;line-height:1.4;font-weight:700}
-p{margin:0 0 12px;max-width:64ch}
-.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid #C3D5E0;background:var(--blueL);color:var(--blue2);font-weight:700;font-size:15px;padding:8px 18px;border-radius:999px}
-.pill.sm{font-size:13px;padding:5px 12px}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
-.head .pill{margin-bottom:16px}
-.head p{color:var(--sub);margin:0}
-
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.75 "Pretendard Variable",Pretendard,system-ui,sans-serif;word-break:keep-all;overflow-x:clip}
+a{color:inherit} img{display:block;max-width:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{color:var(--ink);margin:0;letter-spacing:-.02em;line-height:1.35}
+h2{font-size:clamp(24px,2.8vw,30px);font-weight:700;padding-bottom:14px;border-bottom:2px solid var(--ink);margin-bottom:28px}
+h3{font-size:18px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+section{padding:clamp(56px,7vw,88px) 0}
+section.alt{background:var(--alt)}
+.small{font-size:14px;color:var(--sub)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 /* header */
-.prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--blue);z-index:40}
-header{position:sticky;top:0;z-index:30;background:rgba(250,247,242,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 6px 20px rgba(17,26,46,.04)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
-.logo{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1.25}
-.logo b{font-size:20px;font-weight:800;color:var(--ink);letter-spacing:-.03em}
-.menu{display:flex;gap:2px;align-items:center}
-.menu a{text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px;font-weight:600;color:var(--body)}
-.menu a:hover{color:var(--blue)}
-.btn-k{background:var(--blue)!important;color:#fff!important;border-radius:999px;font-weight:800!important;padding:10px 18px!important;margin-left:8px}
-.burger{display:none;width:52px;height:52px;border-radius:16px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;cursor:pointer}
-.burger span{display:block;width:22px;height:2px;background:var(--ink);box-shadow:0 -7px 0 var(--ink),0 7px 0 var(--ink)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-
-/* hero */
-.hero{background:linear-gradient(135deg,#EFE6DA 0%,#F5EFE6 50%,#FAF7F2 100%);border-bottom:1px solid var(--line)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;padding-block:clamp(56px,8vw,104px)}
-.hero h1{margin:18px 0 18px}
-.hero .lead{font-size:18px;color:var(--body)}
-.tel{display:block;font-size:clamp(40px,5.4vw,60px);font-weight:900;color:var(--ink);text-decoration:none;letter-spacing:-.02em;line-height:1.1;margin-top:26px;font-variant-numeric:tabular-nums}
-.hours{color:var(--sub);font-size:16px;margin:10px 0 0}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
-.b .ic{width:20px;height:20px}
-.b.blue{background:var(--blue);color:#fff;box-shadow:0 10px 24px rgba(74,120,148,.25)}
-.b.blue:hover{background:var(--blue2)}
-.b.line{background:#fff;color:var(--ink);border-color:#D9CFC1}
-.b.wline{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-.b.white{background:#fff;color:var(--blue2)}
-.sns{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.sns a{text-decoration:none;border:1px solid #D9CFC1;background:#fff;border-radius:999px;padding:9px 18px;font-weight:700;font-size:15px;color:var(--ink)}
-.sns a:hover{border-color:var(--blue);color:var(--blue)}
-.fact{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px);box-shadow:0 20px 50px rgba(17,26,46,.07)}
-.fact h2{font-size:22px;margin-bottom:12px}
-.fact dl{margin:0}
-.fact div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
-.fact dt{color:var(--sub);font-weight:600}.fact dd{margin:0;color:var(--ink);font-weight:600}
-
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 24px}
-.stat b{display:block;font-size:clamp(30px,3.6vw,42px);font-weight:900;color:var(--blue);letter-spacing:-.03em;line-height:1.1}
-.stat b small{font-size:.5em;margin-left:2px;color:var(--ink)}
-.stat span{color:var(--sub);font-size:15px;font-weight:600}
-a.stat{display:block;text-decoration:none}a.stat:hover{border-color:var(--blue)}
-.stat em{display:block;font-style:normal;color:var(--blue);font-size:13px;font-weight:700;margin-top:8px}
-.note{font-size:13px;color:var(--sub);margin:14px 0 0}
-
-/* services */
-.case{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(28px,4vw,48px);box-shadow:0 20px 50px rgba(17,26,46,.06)}
-.case h3{font-size:clamp(24px,3vw,32px);font-weight:800;margin:0;line-height:1.35;letter-spacing:-.02em}
-.case-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
-.case-flow div{background:var(--bg);border-radius:18px;padding:24px 22px}
-.case-flow b{display:block;color:var(--blue2);font-weight:800;margin-bottom:8px}
-.case-flow p{margin:0;color:var(--body);font-size:15.5px}
-.case-flow .res{background:linear-gradient(120deg,var(--blue),#7FA3BA)}
-.case-flow .res b,.case-flow .res p{color:#fff}
-.case-flow .res strong{display:block;font-size:clamp(22px,2.1vw,27px);white-space:nowrap;letter-spacing:-.02em;font-weight:900;margin-bottom:4px}
-@media (max-width:760px){.case-flow{grid-template-columns:minmax(0,1fr)}}
-.lead-card{background:linear-gradient(120deg,var(--blue),#7FA3BA);color:#fff;border-radius:24px;padding:clamp(30px,4vw,48px);margin-bottom:16px}
-.lead-card .pill{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
-.lead-card h3{color:#fff;font-size:clamp(26px,3vw,34px);font-weight:800;margin:16px 0 10px}
-.lead-card p{color:rgba(255,255,255,.88);font-size:16px;margin:0}
-.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
-.sp{background:var(--blueL);border-radius:20px;padding:28px 26px;display:flex;flex-direction:column;gap:10px}
-.sp .pill{align-self:flex-start;background:#fff}
-.sp h3{font-size:21px;font-weight:800}
-.sp p{color:var(--body);font-size:15px;margin:0}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.it{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 24px;transition:border-color .2s,transform .2s}
-.it:hover{border-color:var(--blue);transform:translateY(-2px)}
-.it .k{font-size:13px;font-weight:700;color:var(--blue)}
-.it h3{margin:6px 0 8px;font-weight:800}
-.it p{font-size:15px;color:var(--sub);margin:0}
-.it:last-child:nth-child(3n+2){grid-column:span 2}
-.fee{margin:22px 0 0;font-size:13px;line-height:1.6;color:var(--sub);max-width:none}
-
-/* about */
-.ab{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,6vw,80px);align-items:start}
-.ab .name b{display:block;font-size:34px;font-weight:800;color:var(--ink);letter-spacing:-.03em}
-.ab .name{color:var(--sub);font-weight:600;margin:16px 0 18px}
-.tags{display:flex;gap:8px;flex-wrap:wrap}
-.ab blockquote{margin:0 0 20px;font-size:clamp(20px,2.2vw,25px);line-height:1.5;font-weight:800;color:var(--ink);letter-spacing:-.02em}
-.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:8px 26px 18px;margin-top:24px}
-.panel h3{font-size:15px;color:var(--blue);margin:20px 0 4px}
-.cv{list-style:none;margin:0;padding:0}
-.cv li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink)}
-.cv li:last-child{border-bottom:0}
-.cv em{font-style:normal;font-weight:800;color:var(--blue);flex:none}
-
-/* honors */
-.hon{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
-.hc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 22px;display:flex;flex-direction:column;gap:6px}
-.hc .when{font-size:13px;font-weight:800;color:var(--blue)}
-.hc h3{font-size:17px;font-weight:800}
-.hc p{font-size:14px;color:var(--sub);margin:0}
-.hc.main{background:var(--blue);border-color:var(--blue)}
-.hc.main h3{color:#fff}.hc.main p,.hc.main .when{color:rgba(255,255,255,.85)}
-.gh{font-size:18px;font-weight:800;margin:48px 0 16px}
-.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-.gi{flex:0 0 clamp(170px,22vw,220px);scroll-snap-align:start;border:1px solid var(--line);border-radius:16px;background:#fff;padding:12px;cursor:zoom-in;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:10px}
-.gi img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#fff;border-radius:8px}
-.gi span{font-size:13px;line-height:1.45;color:var(--sub)}.gi b{display:block;color:var(--ink)}
-.galnav{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
-.galnav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer;color:var(--ink)}
-dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,720px);max-height:92vh}
-dialog.lb::backdrop{background:rgba(10,16,30,.8)}
-dialog.lb img{max-width:100%;max-height:82vh;display:block;margin:0 auto;border-radius:10px}
-dialog.lb p{color:#fff;text-align:center;margin:12px auto 0}
-dialog.lb button{position:absolute;top:8px;right:8px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;font-size:20px;cursor:pointer}
-
-/* steps */
-.steps li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 26px}
-.steps p{color:var(--sub);font-size:15px;margin:6px 0 0}
-.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
-.steps li{counter-increment:s}
-.steps li::before{content:"STEP " counter(s);font-size:13px;font-weight:900;color:var(--blue);display:block;margin-bottom:8px}
-
-/* column (blog) */
-.col{border-top:1px solid var(--line)}
-.col a{display:block;text-decoration:none;padding:26px 6px;border-bottom:1px solid var(--line)}
-.col a:hover h3{color:var(--blue)}
-.col h3{font-size:20px;font-weight:800;margin-bottom:6px}
-.col p{color:var(--sub);margin:0}
-
-/* consult banner */
-.cb{background:linear-gradient(135deg,var(--blue2),var(--blue) 60%,#7FA3BA);color:#fff;padding:clamp(56px,8vw,96px) 0}
-.cb h2{color:#fff}
-.cb p{color:rgba(255,255,255,.9);margin-top:14px;font-size:17px}
-.cb .cta{max-width:560px}
-.cb .b{flex:1 1 220px}
-
-/* location */
-.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
-.loc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(26px,3.5vw,40px);display:flex;flex-direction:column;gap:20px}
-.loc .addr{font-size:clamp(21px,2.3vw,26px);line-height:1.45;font-weight:600;color:var(--ink);margin:0}
-.loc .addr b{font-weight:900}
-.pk{display:block;font-size:13px;color:var(--sub);margin-top:2px;line-height:1.5}
-.lm{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.lm li{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink)}
-.lm i{font-style:normal;flex:none;width:48px;text-align:center;font-size:12px;font-weight:800;padding:4px 0;border-radius:999px;background:var(--blueL);color:var(--blue)}
-.maps{display:flex;gap:8px;flex-wrap:wrap}
-.maps .b{flex:1 1 130px;min-height:50px;font-size:15px}
-.info{background:#fff;border:1px solid var(--line);border-radius:24px;padding:10px 28px}
-.info div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink)}
-.info div:last-child{border-bottom:0}
-.info div>span:first-child{color:var(--sub);font-weight:600}
-.info a{font-weight:700;color:var(--blue2)}
-.nw{white-space:nowrap}
-
-/* footer */
-footer{background:var(--bg);border-top:1px solid var(--line);padding:56px 0 120px}
-.ft{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
-.ft .tel{font-size:clamp(32px,4vw,44px);margin-top:14px}
-.ft h4{margin:0 0 12px;color:var(--blue2);font-size:16px}
-.ft ul{list-style:none;margin:0;padding:0}
-.ft li a{display:block;padding:7px 0;text-decoration:none;color:var(--body)}
-.ft li a:hover{color:var(--blue)}
-.legal{border-top:1px solid var(--line);margin-top:40px;padding-top:24px;font-size:14px;color:var(--sub)}
-.legal p{margin:0 0 4px;max-width:none}
-
-/* fixed bottom bar */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:35;background:rgba(250,247,242,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px max(5vw,14px) calc(10px + env(safe-area-inset-bottom))}
-.bar .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.bar .b{min-height:52px;padding:0 10px;font-size:15px}
-.bar .b.blue{box-shadow:none}
-
-/* mobile menu */
+header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{text-decoration:none;font-size:19px;font-weight:700;color:var(--ink)}
+.menu{display:flex;align-items:center;gap:22px;font-size:15px}
+.menu a{text-decoration:none;color:var(--body)}
+.menu a:hover{color:var(--blue2);text-decoration:underline;text-underline-offset:4px}
+.menu .tel-s{font-weight:700;color:var(--ink)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;width:44px;height:40px;cursor:pointer}
+.burger span{display:block;width:18px;height:2px;margin:0 auto;background:var(--ink);box-shadow:0 -6px 0 var(--ink),0 6px 0 var(--ink)}
 .drawer{display:none}
-@media(max-width:960px){
- .menu{display:none}.burger{display:inline-flex}
- .drawer.open{display:block;position:fixed;inset:81px 0 0;background:#fff;z-index:29;padding:20px max(5vw,20px);overflow:auto}
- .drawer a{display:block;padding:16px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px;font-weight:700;color:var(--ink)}
- .drawer .b{margin-top:18px;width:100%}
- .grid,.spec{grid-template-columns:repeat(2,minmax(0,1fr))}
- .it:last-child:nth-child(3n+2){grid-column:auto}.it:last-child:nth-child(odd){grid-column:1/-1}
- .steps,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
- .ft{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ft>div:first-child{grid-column:1/-1}
-}
-@media(max-width:760px){
+/* buttons */
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;font:inherit;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--blue);cursor:pointer}
+.b .ic{width:18px;height:18px}
+.b.blue{background:var(--blue);color:#fff} .b.blue:hover{background:var(--blue2)}
+.b.line{background:transparent;color:var(--blue2)} .b.line:hover{background:#fff}
+/* hero */
+.hero{padding:clamp(48px,7vw,84px) 0 clamp(40px,6vw,64px);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:start}
+.where{font-size:14px;color:var(--sub);margin-bottom:10px}
+h1{font-size:clamp(30px,4.4vw,44px);font-weight:700}
+.lead{font-size:17px;margin:16px 0 24px}
+.call{margin:0 0 4px;font-size:15px;color:var(--sub)}
+.call a{font-size:clamp(26px,3.2vw,32px);font-weight:700;color:var(--ink);text-decoration:none;margin-left:6px;letter-spacing:.01em}
+.cta{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.review{margin:22px 0 0;font-size:14px;color:var(--sub)}
+.review a{color:var(--blue2);font-weight:600}
+.office{border-top:2px solid var(--ink);font-size:15px}
+.office caption{text-align:left;font-weight:700;color:var(--ink);padding:0 0 10px;font-size:16px}
+.office table{width:100%;border-collapse:collapse}
+.office th,.office td{text-align:left;vertical-align:top;padding:11px 0;border-bottom:1px solid var(--line)}
+.office th{width:6.5em;font-weight:500;color:var(--sub)}
+.office td{color:var(--ink)}
+/* case */
+.story{max-width:720px;border-left:3px solid var(--blue);padding:4px 0 4px clamp(18px,3vw,28px)}
+.story h3{font-size:clamp(19px,2.2vw,22px);margin-bottom:14px}
+.story strong{color:var(--blue2)}
+.story .sign{margin-top:18px;color:var(--ink);font-weight:600}
+/* services */
+.svc{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+.svc th,.svc td{text-align:left;vertical-align:top;padding:14px 0;border-bottom:1px solid var(--line)}
+.svc th{width:13em;color:var(--ink);font-weight:700;padding-right:16px}
+.fee{margin-top:18px;font-size:13px;color:var(--sub);max-width:none}
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.hello{font-size:19px;font-weight:700;color:var(--ink);margin-bottom:12px}
+.ab h3{font-size:15px;color:var(--blue2);margin:22px 0 6px}
+.cv{list-style:none;margin:0;padding:0;font-size:15px}
+.cv li{display:flex;gap:10px;padding:7px 0;border-bottom:1px dotted var(--line);color:var(--ink)}
+.cv em{font-style:normal;color:var(--sub);flex:none;width:2.2em}
+/* gallery */
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gi{flex:0 0 clamp(160px,20vw,200px);scroll-snap-align:start;border:1px solid var(--line);background:#fff;padding:10px;cursor:zoom-in;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:8px;border-radius:2px}
+.gi img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#fff}
+.gi span{font-size:13px;line-height:1.45;color:var(--sub)} .gi b{display:block;color:var(--ink);font-weight:600}
+.galnav{display:flex;gap:6px;justify-content:flex-end;margin-top:8px}
+.galnav button{width:40px;height:40px;border:1px solid var(--line);background:#fff;border-radius:2px;cursor:pointer;color:var(--ink)}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,720px);max-height:92vh}
+dialog.lb::backdrop{background:rgba(20,20,20,.8)}
+dialog.lb img{max-width:100%;max-height:82vh;margin:0 auto}
+dialog.lb p{color:#fff;text-align:center;margin:10px auto 0}
+dialog.lb button{position:absolute;top:6px;right:6px;width:40px;height:40px;border:0;background:#fff;font-size:20px;cursor:pointer}
+/* process */
+.steps{margin:0;padding-left:1.3em;font-size:15px}
+.steps li{padding:6px 0} .steps b{color:var(--ink)}
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.addr{font-size:19px;font-weight:600;color:var(--ink);line-height:1.6}
+.lm{list-style:none;margin:14px 0 18px;padding:0;font-size:15px}
+.lm li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.lm i{font-style:normal;color:var(--sub);flex:none;width:2.6em}
+.pk{display:block;font-size:13px;color:var(--sub)}
+.maps{display:flex;gap:8px;flex-wrap:wrap} .maps .b{min-height:42px;padding:0 16px;font-size:14px}
+.info{width:100%;border-collapse:collapse;font-size:15px}
+.info th,.info td{text-align:left;vertical-align:top;padding:10px 0;border-bottom:1px solid var(--line)}
+.info th{width:6.5em;font-weight:500;color:var(--sub)}
+.info a{color:var(--blue2);font-weight:600}
+.nw{white-space:nowrap}
+/* footer */
+footer{border-top:1px solid var(--line);padding:32px 0 40px;font-size:13px;color:var(--sub)}
+footer p{margin:0 0 4px;max-width:none}
+footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--body)}
+.bar{display:none}
+@media(max-width:860px){
+ .menu{display:none} .burger{display:block}
+ .drawer.open{display:block;position:fixed;inset:65px 0 0;background:var(--bg);z-index:29;padding:8px max(5vw,20px);overflow:auto}
+ .drawer a{display:block;padding:14px 2px;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px;color:var(--ink)}
  .hero .wrap,.ab,.ct{grid-template-columns:minmax(0,1fr)}
- .cta .b{flex:1 1 100%}
+ .svc th{width:auto;display:block;padding-bottom:2px;border:0} .svc td{display:block;padding-top:0} .svc tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .svc th,.svc td{border-bottom:0}
+ .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--bg);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+ .bar .in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:6px} .bar .b{min-height:46px;padding:0 6px;font-size:14px}
+ footer{padding-bottom:96px}
 }
-@media(max-width:560px){
- .grid,.spec,.steps{grid-template-columns:minmax(0,1fr)}
- .it:last-child:nth-child(odd){grid-column:auto}
- .fact div,.info div{grid-template-columns:minmax(0,1fr);gap:2px}
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="prog" id="prog"></div>
 <header>
  <div class="wrap nav">
-  <a class="logo" href="#top"><b>세무사주은영사무소</b></a>
+  <a class="logo" href="#top">세무사주은영사무소</a>
   <nav class="menu" aria-label="주요 메뉴">
-   <a href="#cases">함께한 이야기</a><a href="#services">업무분야</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#process">상담 절차</a><a href="#contact">오시는 길</a>
-   <a class="btn-k" href="https://pf.kakao.com/_xbUcQG">카카오톡 채널 바로가기</a>
+   <a href="#cases">상담 사례</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#contact">오시는 길</a>
+   <a class="tel-s" href="tel:031-339-3012">031-339-3012</a>
   </nav>
   <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
  </div>
 </header>
 <nav class="drawer" id="drawer" aria-label="모바일 메뉴">
- <a href="#cases">함께한 이야기</a><a href="#services">업무분야</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#process">상담 절차</a><a href="#contact">오시는 길</a>
- <a class="b blue" href="https://pf.kakao.com/_xbUcQG">카카오톡 채널 바로가기</a>
+ <a href="#cases">상담 사례</a><a href="#services">업무 안내</a><a href="#about">세무사 소개</a><a href="#honors">위촉·표창</a><a href="#contact">오시는 길</a><a href="https://pf.kakao.com/_xbUcQG">카카오톡 채널</a>
 </nav>
 
 <main id="top">
 <section class="hero">
  <div class="wrap">
   <div>
-   <h1>숫자 뒤의 사정까지<br>보는 세무 파트너</h1>
+   <p class="where">용인 처인구 역북동 · 명지대역 인근</p>
+   <h1>세무사주은영사무소</h1>
    <p class="lead">숫자는 정확하게, 마음은 편안하게.<br>기장부터 법인세, 상속·증여까지 10년 넘게 일해 온 세무사가 곁에서 직접 챙깁니다.</p>
-   <a class="tel" href="tel:031-339-3012">031-339-3012</a>
-   <p class="hours">월–목 09:00–18:00 · 금 09:00–16:00 · 주말 상담 가능(사전 문의)</p>
+   <p class="call">상담 전화 <a href="tel:031-339-3012">031-339-3012</a></p>
+   <p class="small">월–목 09:00–18:00 · 금 09:00–16:00 · 주말에도 미리 연락 주시면 상담합니다</p>
    <div class="cta">
     <a class="b blue" href="tel:031-339-3012"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>전화 상담</a>
     <a class="b line" href="https://pf.kakao.com/_xbUcQG/chat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z" fill="currentColor"/></svg>카카오톡 상담</a>
    </div>
-   <div class="sns"><a href="https://www.instagram.com/joo.tax">인스타그램</a><a href="https://blog.naver.com/jootax1230">블로그</a><a href="https://pf.kakao.com/_xbUcQG">카카오톡 채널</a></div>
+   <p class="review">네이버 플레이스에 실제 고객분들이 남겨 주신 리뷰 230건 (2026년 12월 기준) · <a href="https://map.naver.com/p/search/%EC%84%B8%EB%AC%B4%EC%82%AC%EC%A3%BC%EC%9D%80%EC%98%81%EC%82%AC%EB%AC%B4%EC%86%8C" target="_blank" rel="noopener">리뷰 보기</a></p>
   </div>
-  <aside class="fact" aria-label="사무소 요약">
-   <h2>세무사주은영사무소</h2>
-   <dl>
-    <div><dt>대표 세무사</dt><dd>주은영</dd></div>
-    <div><dt>개업</dt><dd>2015년 7월, 용인</dd></div>
-    <div><dt>주요 업무</dt><dd>법인전환, 상속·증여</dd></div>
-    <div><dt>수상</dt><dd>2025 한국세무사회 공로상<br>2025 용인세무서 표창장</dd></div>
-    <div><dt>위치</dt><dd>명지대역 인근, 역북동 이마트 맞은편</dd></div>
-   </dl>
-  </aside>
+  <div class="office">
+   <table><caption>사무소 안내</caption>
+    <tr><th>대표 세무사</th><td>주은영</td></tr>
+    <tr><th>개업</th><td>2015년 7월, 용인</td></tr>
+    <tr><th>주요 업무</th><td>법인전환, 상속·증여</td></tr>
+    <tr><th>수상</th><td>2025 한국세무사회 공로상<br>2025 용인세무서 표창장</td></tr>
+    <tr><th>위치</th><td>역북동 이마트 맞은편, 베르뉴스퀘어 6층</td></tr>
+   </table>
+  </div>
  </div>
 </section>
 
-<section class="band gray" aria-label="사무소 현황" style="padding-block:40px">
+<section id="cases">
  <div class="wrap">
-  <div class="stats">
-   <div class="stat"><b>2015</b><span>용인 개업</span></div>
-   <div class="stat"><b>10<small>년+</small></b><span>세무사 경력</span></div>
-   <a class="stat rv" href="https://map.naver.com/p/search/%EC%84%B8%EB%AC%B4%EC%82%AC%EC%A3%BC%EC%9D%80%EC%98%81%EC%82%AC%EB%AC%B4%EC%86%8C" target="_blank" rel="noopener"><b>230<small>건</small></b><span>실제 고객이 남긴<br>네이버 플레이스 리뷰</span><em>리뷰 보러 가기 →</em></a>
-   <div class="stat"><b>13<small>개</small></b><span>세무서·세무사회·공공기관 위촉 활동</span></div>
-  </div>
-  <p class="note">2026년 12월 기준</p>
- </div>
-</section>
-
-<section class="band" id="cases">
- <div class="wrap">
-  <div class="head"><div><span class="pill">함께한 이야기</span><h2>세금 이야기 뒤에는<br>늘 사람이 있습니다</h2></div><p>실제로 함께했던 일입니다.<br>의뢰인 보호를 위해 이름과 회사 정보는 밝히지 않습니다.</p></div>
-  <article class="case">
-   <div class="case-top"><h3>하지도 않은 사업의 세금,<br>혼자 감당하지 않으시도록</h3></div>
-   <div class="case-flow">
-    <div><b>그날</b><p>어느 날 한 분이 사무실 문을 두드리셨습니다. 사업을 한 적도 없는데, 감당할 수 없을 만큼 큰 세금이 나왔다고요. 어디서부터 물어봐야 할지조차 막막하다고 하셨습니다.</p></div>
-    <div><b>함께한 일</b><p>그분 한 사람의 세금만 봐서는 답이 보이지 않았습니다. 그래서 세금이 시작된 회사의 장부 전체를 처음부터 한 장씩 다시 들여다보고, 바로잡아야 할 근거를 하나하나 찾아 함께 다퉜습니다.</p></div>
-    <div class="res"><b>그리고</b><p><strong>1,005,268,640원</strong>세금 부담을 덜어 드렸습니다. 숫자 뒤에 있는 한 사람의 사정까지 보는 것, 제가 일하는 방식입니다.</p></div>
-   </div>
+  <h2>상담 사례</h2>
+  <article class="story">
+   <h3>사업을 한 적이 없는데 세금이 나왔다며 찾아오신 분</h3>
+   <p>어느 날 한 분이 사무실 문을 두드리셨습니다. 사업을 한 적도 없는데 감당할 수 없을 만큼 큰 세금이 나왔다고, 어디서부터 물어봐야 할지조차 막막하다고 하셨습니다.</p>
+   <p>그분 한 사람의 세금만 봐서는 답이 보이지 않았습니다. 그래서 세금이 시작된 회사의 장부 전체를 처음부터 다시 들여다보고, 바로잡아야 할 근거를 하나하나 찾아 함께 다퉜습니다.</p>
+   <p>그 결과 <strong>1,005,268,640원</strong>의 세금 부담을 덜어 드릴 수 있었습니다.</p>
+   <p class="sign">숫자 뒤에 있는 한 사람의 사정까지 보는 것, 제가 일하는 방식입니다.</p>
   </article>
+  <p class="small" style="margin-top:20px">의뢰인 보호를 위해 이름과 회사 정보는 밝히지 않습니다.</p>
  </div>
 </section>
 
-<section class="band gray" id="services">
+<section class="alt" id="services">
  <div class="wrap">
-  <div class="head"><div><span class="pill">업무분야</span><h2>업종을 아는 세무사가<br>처음부터 끝까지</h2></div><p>법인세와 종합소득세, 법인전환, 상속·증여,<br>업종별 세무까지 상담합니다.</p></div>
-  <article class="lead-card"><span class="pill sm">기업 맞춤 서비스</span><h3>기업마다 다른 사정에 맞춘 세무</h3><p>같은 법인세라도 업종과 규모, 성장 단계에 따라 답이 다릅니다. 회사의 상황을 먼저 이해한 뒤 기장부터 세액공제, 법인전환까지 그 기업에 맞게 설계하고 직접 챙깁니다.</p></article>
-  <div class="spec">
-<article class="sp"><span class="pill sm">업종</span><h3>제조업 세무</h3><p>원가와 재고 관리 등 제조업 특성에 맞춘 기장, 결산, 법인세 신고.</p></article>
-<article class="sp"><span class="pill sm">업종</span><h3>유튜버 · BJ · 크리에이터</h3><p>광고·후원 수익 신고, 사업자 등록, 장비·제작비 경비 처리.</p></article>
-  </div>
-  <div class="grid">
-<article class="it"><span class="k">재산</span><h3>상속 · 증여</h3><p>재산 평가와 사전 증여 계획, 상속세·증여세 신고까지 직접 상담합니다.</p></article>
-<article class="it"><span class="k">용인세무기장</span><h3>사업자 장부 기장</h3><p>매월 장부 작성과 원천세·4대보험 신고를 맡아 사업에만 집중하시도록 돕습니다.</p></article>
-<article class="it"><span class="k">법인</span><h3>법인세</h3><p>법인 결산과 법인세 신고, 법인 전환과 설립 단계의 세무 구조 상담.</p></article>
-<article class="it"><span class="k">개인</span><h3>종합소득세</h3><p>사업·프리랜서·임대 소득 신고, 필요경비와 공제 항목 검토.</p></article>
-<article class="it"><span class="k">재산</span><h3>양도소득세</h3><p>부동산·주식 양도 전 세액 시뮬레이션과 비과세·감면 요건 확인.</p></article>
-<article class="it"><span class="k">사업자 공통</span><h3>부가가치세</h3><p>확정·예정신고와 매입세액 공제 검토.</p></article>
-  </div>
-  <p class="fee">기본 수수료 (부가세 별도) · 상담 10만원 · 부가세 신고 10만원부터 · 종합소득세 신고 10만원부터 · 법인세 신고 50만원부터 · 월 기장료 개인 10만원, 법인 15만원</p>
+  <h2>업무 안내</h2>
+  <p>같은 법인세라도 업종과 규모, 성장 단계에 따라 답이 다릅니다. 회사의 상황을 먼저 듣고, 기장부터 세액공제, 법인전환까지 그 회사에 맞게 챙깁니다.</p>
+  <table class="svc"><tr><th>상속 · 증여</th><td>재산 평가와 사전 증여 계획, 상속세·증여세 신고까지 직접 상담합니다.</td></tr><tr><th>사업자 장부 기장</th><td>매월 장부 작성과 원천세·4대보험 신고를 맡아 사업에만 집중하시도록 돕습니다.</td></tr><tr><th>법인세</th><td>법인 결산과 법인세 신고, 법인 전환과 설립 단계의 세무 구조 상담.</td></tr><tr><th>종합소득세</th><td>사업·프리랜서·임대 소득 신고, 필요경비와 공제 항목 검토.</td></tr><tr><th>양도소득세</th><td>부동산·주식 양도 전 세액 시뮬레이션과 비과세·감면 요건 확인.</td></tr><tr><th>부가가치세</th><td>확정·예정신고와 매입세액 공제 검토.</td></tr><tr><th>제조업 세무</th><td>원가와 재고 관리 등 제조업 특성에 맞춘 기장, 결산, 법인세 신고.</td></tr><tr><th>유튜버 · BJ · 크리에이터</th><td>광고·후원 수익 신고, 사업자 등록, 장비·제작비 경비 처리.</td></tr></table>
+  <p class="fee">기본 수수료(부가세 별도) · 상담 10만원 · 부가세 신고 10만원부터 · 종합소득세 신고 10만원부터 · 법인세 신고 50만원부터 · 월 기장료 개인 10만원, 법인 15만원</p>
  </div>
 </section>
 
-<section class="band" id="about">
- <div class="wrap ab">
-  <div>
-   <span class="pill">세무사 소개</span>
-   <p class="name"><b>주은영</b>대표 세무사</p>
-   <div class="tags"><span class="pill sm">2025 한국세무사회 공로상</span><span class="pill sm">2025 용인세무서 표창</span></div>
-  </div>
-  <div>
-   <blockquote>대표님의 현명한 선택을 위해, 경력 10년 이상의 꼼꼼함으로 지원합니다.</blockquote>
-   <p>2015년 용인에서 사무소를 연 뒤 용인세무서 민원조정위원회와 국세심사위원회, 용인특례시의회 결산검사위원으로 활동했고, 한국세무사회·중부지방세무사회 감리위원으로 신고 품질을 검토해 왔습니다.</p>
-   <div class="panel">
-    <h3>자격</h3>
-    <ul class="cv"><li><em>2014</em>세무사 시험 합격</li></ul>
-    <h3>주요 경력</h3>
-    <ul class="cv">
-<li><em>現</em>용인세무서 민원조정위원회 위원</li>
+<section id="about">
+ <div class="wrap">
+  <h2>세무사 소개</h2>
+  <div class="ab">
+   <div>
+    <p class="hello">안녕하세요, 세무사 주은영입니다.</p>
+    <p>2014년 세무사 시험에 합격했고, 2015년 용인에서 사무소를 열었습니다.</p>
+    <p>그동안 용인세무서 민원조정위원회와 국세심사위원회, 용인특례시의회 결산검사위원으로 활동했고, 한국세무사회·중부지방세무사회 감리위원으로 신고 품질을 검토해 왔습니다.</p>
+    <h3>수상</h3>
+    <ul class="cv"><li><em>賞</em>2025년 한국세무사회 공로상 수상</li>
+<li><em>賞</em>2025년 용인세무서 표창장 수상</li></ul>
+   </div>
+   <div>
+    <h3 style="margin-top:0">주요 경력</h3>
+    <ul class="cv"><li><em>現</em>용인세무서 민원조정위원회 위원</li>
 <li><em>現</em>중부지방세무사회 연수교육위원회 위원</li>
 <li><em>現</em>중부지방세무사회 업무정화조사위원회 위원</li>
 <li><em>現</em>경기도용인교육지원청 교습비등 조정위원회 위원</li>
@@ -352,32 +218,15 @@ footer{background:var(--bg);border-top:1px solid var(--line);padding:56px 0 120p
 <li><em>前</em>한국세무사회 세무조정 및 성실신고 감리위원회 위원</li>
 <li><em>前</em>중부지방세무사회 세무조정 감리위원회 상임위원</li>
 <li><em>前</em>용인시 마을세무사</li>
-<li><em>前</em>용인에코타운 주변영향지역 주민지원기금운용</li>
-    </ul>
-    <h3>수상</h3>
-    <ul class="cv">
-<li><em>賞</em>2025년 한국세무사회 공로상 수상</li>
-<li><em>賞</em>2025년 용인세무서 표창장 수상</li>
-    </ul>
+<li><em>前</em>용인에코타운 주변영향지역 주민지원기금운용</li></ul>
    </div>
   </div>
  </div>
 </section>
 
-<section class="band gray" id="honors">
+<section class="alt" id="honors">
  <div class="wrap">
-  <div class="head"><div><span class="pill">위촉 · 표창</span><h2>지역과 세무사회가<br>믿고 맡긴 일들</h2></div><p>세무서, 시의회, 세무사회에서 위촉받아<br>납세자 지원과 심사·검토를 맡아 왔습니다.</p></div>
-  <div class="hon">
-<article class="hc main"><span class="when">2025</span><h3>한국세무사회 공로상</h3><p>세무사회 활동 공로로 수상</p></article>
-<article class="hc main"><span class="when">2025</span><h3>용인세무서 표창장</h3><p>용인세무서장 표창 수상</p></article>
-<article class="hc "><span class="when">현재</span><h3>용인세무서 민원조정위원회 위원</h3><p>납세자 민원 조정 심의</p></article>
-<article class="hc "><span class="when">현재</span><h3>용인세무서 나눔세무사</h3><p>영세납세자지원단 위촉</p></article>
-<article class="hc "><span class="when">이전</span><h3>용인특례시의회 결산검사위원</h3><p>2025 회계연도 결산검사</p></article>
-<article class="hc "><span class="when">이전</span><h3>용인세무서 국세심사위원회 위원</h3><p>과세 처분 심사 참여</p></article>
-<article class="hc "><span class="when">이전</span><h3>한국세무사회 감리위원</h3><p>세무조정 및 성실신고 감리위원회</p></article>
-<article class="hc "><span class="when">이전</span><h3>용인시 마을세무사</h3><p>지역 주민 무료 세무 상담</p></article>
-  </div>
-  <h3 class="gh">위촉장 · 표창장</h3>
+  <h2>위촉장 · 표창장</h2>
   <div class="gal" id="gal">
 <button class="gi" type="button" data-src="certs/award-kacpta.jpg" data-cap="2025 한국세무사회 공로상"><img src="certs/award-kacpta.jpg" alt="한국세무사회 공로상 표창장" loading="lazy"><span><b>2025</b>한국세무사회 공로상</span></button>
 <button class="gi" type="button" data-src="certs/award-yongin-nts.jpg" data-cap="2025 용인세무서 표창장"><img src="certs/award-yongin-nts.jpg" alt="용인세무서 표창장 표창장" loading="lazy"><span><b>2025</b>용인세무서 표창장</span></button>
@@ -394,37 +243,14 @@ footer{background:var(--bg);border-top:1px solid var(--line);padding:56px 0 120p
  </div>
 </section>
 
-<section class="band" id="process">
+<section id="contact">
  <div class="wrap">
-  <div class="head"><div><span class="pill">상담 절차</span><h2>문의부터 사후관리까지</h2></div></div>
-  <ol class="steps">
-   <li><h3>문의</h3><p>전화, 카카오톡, 이메일로 상황을 간단히 알려 주세요.</p></li>
-   <li><h3>자료 확인</h3><p>필요한 서류를 안내드리고 사실관계를 확인합니다.</p></li>
-   <li><h3>방향 제안</h3><p>예상 세액과 선택지를 비교해 설명드립니다.</p></li>
-   <li><h3>신고 · 사후관리</h3><p>신고 대리 후 결과와 다음 일정까지 챙깁니다.</p></li>
-  </ol>
- </div>
-</section>
-
-<section class="cb">
- <div class="wrap">
-  <h2>세무 상담 신청</h2>
-  <p>상황을 먼저 들려주시면 필요한 절차와 예상 일정을 안내해 드립니다.</p>
-  <div class="cta">
-   <a class="b white" href="https://pf.kakao.com/_xbUcQG/chat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z" fill="currentColor"/></svg>카카오톡 상담</a>
-   <a class="b wline" href="tel:031-339-3012">031-339-3012</a>
-  </div>
- </div>
-</section>
-
-<section class="band" id="contact">
- <div class="wrap">
-  <div class="head"><div><span class="pill">오시는 길</span><h2>명지대역 인근,<br>역북동 이마트 맞은편</h2></div></div>
+  <h2>오시는 길 · 상담 문의</h2>
   <div class="ct">
-   <div class="loc">
-    <p class="addr">경기도 용인시 처인구<br>명지로60번길 8-4<br><b>베르뉴스퀘어 6층 602호</b></p>
+   <div>
+    <p class="addr">경기도 용인시 처인구 명지로60번길 8-4<br>베르뉴스퀘어 6층 602호</p>
     <ul class="lm">
-     <li><i>역</i>에버라인 명지대역 1번 출구 882m</li>
+     <li><i>지하철</i>에버라인 명지대역 1번 출구에서 882m</li>
      <li><i>버스</i>이마트상공회의소 정류장 바로 앞</li>
      <li><i>위치</i>역북동 이마트 맞은편 건물</li>
      <li><i>주차</i><span>건물 주차장 무료 · 원하시면 주차타워 주차도 지원해 드려요<small class="pk">역북동에서도 주차가 편한 건물이라 차로 오셔도 편하게 방문하실 수 있어요.</small></span></li>
@@ -435,14 +261,17 @@ footer{background:var(--bg);border-top:1px solid var(--line);padding:56px 0 120p
      <button class="b line" type="button" id="cpy">주소 복사</button>
     </div>
    </div>
-   <div class="info">
-    <div><span>전화</span><a href="tel:031-339-3012">031-339-3012</a></div>
-    <div><span>이메일</span><a href="mailto:ey@jootax.com">ey@jootax.com</a></div>
-    <div><span>카카오톡</span><a href="https://pf.kakao.com/_xbUcQG/chat">카카오톡 채널 상담하기</a></div>
-    <div><span>블로그</span><a href="https://blog.naver.com/jootax1230">blog.naver.com/jootax1230</a></div>
-    <div><span>인스타그램</span><a href="https://www.instagram.com/joo.tax">@joo.tax</a></div>
-    <div><span>업무 시간</span><span>월–목 <span class="nw">09:00–18:00</span><br>금 <span class="nw">09:00–16:00</span></span></div>
-    <div><span>주말 상담</span><span>주말에도 상담 가능합니다. 전화나 카카오톡으로 먼저 문의해 주세요.</span></div>
+   <div>
+    <table class="info">
+     <tr><th>전화</th><td><a href="tel:031-339-3012">031-339-3012</a></td></tr>
+     <tr><th>이메일</th><td><a href="mailto:ey@jootax.com">ey@jootax.com</a></td></tr>
+     <tr><th>카카오톡</th><td><a href="https://pf.kakao.com/_xbUcQG/chat">카카오톡 채널로 상담하기</a></td></tr>
+     <tr><th>업무 시간</th><td>월–목 <span class="nw">09:00–18:00</span><br>금 <span class="nw">09:00–16:00</span></td></tr>
+     <tr><th>주말</th><td>미리 연락 주시면 주말에도 상담합니다.</td></tr>
+     <tr><th>상담 순서</th><td>전화·카카오톡으로 상황 말씀 → 필요한 서류 안내 → 예상 세액과 방법 설명 → 신고와 이후 일정까지 안내</td></tr>
+     <tr><th>블로그</th><td><a href="https://blog.naver.com/jootax1230">blog.naver.com/jootax1230</a></td></tr>
+     <tr><th>인스타그램</th><td><a href="https://www.instagram.com/joo.tax">@joo.tax</a></td></tr>
+    </table>
    </div>
   </div>
  </div>
@@ -451,22 +280,10 @@ footer{background:var(--bg);border-top:1px solid var(--line);padding:56px 0 120p
 
 <footer>
  <div class="wrap">
-  <div class="ft">
-   <div>
-    <b style="font-size:18px;color:var(--ink)">세무사주은영사무소</b>
-    <a class="tel" href="tel:031-339-3012">031-339-3012</a>
-    <p class="hours">월–목 09:00–18:00 · 금 09:00–16:00 · 주말 상담 가능</p>
-    <div class="sns"><a href="https://www.instagram.com/joo.tax">인스타그램</a><a href="https://blog.naver.com/jootax1230">블로그</a><a href="https://pf.kakao.com/_xbUcQG">카카오톡 채널</a></div>
-   </div>
-   <div><h4>사무소</h4><ul><li><a href="#about">세무사 소개</a></li><li><a href="#cases">함께한 이야기</a></li><li><a href="#services">업무분야</a></li><li><a href="#honors">위촉 · 표창</a></li><li><a href="#contact">오시는 길</a></li></ul></div>
-   <div><h4>상담</h4><ul><li><a href="#process">상담 절차</a></li><li><a href="https://pf.kakao.com/_xbUcQG/chat">카카오톡 상담</a></li><li></li><li><a href="mailto:ey@jootax.com">이메일 문의</a></li></ul></div>
-  </div>
-  <div class="legal">
-   <p>세무사주은영사무소 · 대표 세무사 주은영 · 사업자등록번호 629-35-00050</p>
-   <p>경기도 용인시 처인구 명지로60번길 8-4 베르뉴스퀘어 6층 602호 · ey@jootax.com</p>
-   <p>본 홈페이지의 내용은 일반적인 안내이며, 개별 사안은 상담을 통해 확인하시기 바랍니다.</p>
-   <p>© 2026 세무사주은영사무소</p>
-  </div>
+  <p class="links"><a href="https://blog.naver.com/jootax1230">블로그</a><a href="https://www.instagram.com/joo.tax">인스타그램</a><a href="https://pf.kakao.com/_xbUcQG">카카오톡 채널</a></p>
+  <p>세무사주은영사무소 · 대표 세무사 주은영 · 사업자등록번호 629-35-00050</p>
+  <p>경기도 용인시 처인구 명지로60번길 8-4 베르뉴스퀘어 6층 602호 · 031-339-3012 · ey@jootax.com</p>
+  <p>이 홈페이지의 내용은 일반적인 안내이며, 개별 사안은 상담을 통해 확인해 주세요.</p>
  </div>
 </footer>
 
@@ -478,9 +295,6 @@ footer{background:var(--bg);border-top:1px solid var(--line);padding:56px 0 120p
 
 <dialog class="lb" id="lb"><button type="button" id="lbx" aria-label="닫기">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
 <script>{
-const pg=document.getElementById('prog');
-const onScroll=()=>{const h=document.documentElement;const m=h.scrollHeight-h.clientHeight;pg.style.width=(m>0?h.scrollTop/m*100:0)+'%';};
-addEventListener('scroll',onScroll,{passive:true});onScroll();
 const bg=document.getElementById('burger'),dr=document.getElementById('drawer');
 bg.addEventListener('click',()=>{const o=dr.classList.toggle('open');bg.setAttribute('aria-expanded',o);});
 dr.addEventListener('click',e=>{if(e.target.closest('a')){dr.classList.remove('open');bg.setAttribute('aria-expanded','false');}});
