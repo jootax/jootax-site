@@ -17,7 +17,7 @@
 {"@context":"https://schema.org","@type":"AccountingService","name":"세무사주은영사무소","url":"https://www.jootax.com/","email":"ey@jootax.com","telephone":"+82-31-339-3012","founder":{"@type":"Person","name":"주은영","jobTitle":"세무사"},"foundingDate":"2015-07","openingHours":["Mo-Th 09:00-18:00","Fr 09:00-16:00"],"address":{"@type":"PostalAddress","addressRegion":"경기도","addressLocality":"용인시 처인구","streetAddress":"명지로60번길 8-4 베르뉴스퀘어 6층 602호","addressCountry":"KR"},"sameAs":["https://pf.kakao.com/_xbUcQG","https://www.instagram.com/joo.tax","https://blog.naver.com/jootax1230"]}
 </script>
 <style>
-:root{--bg:#FAF7F2;--alt:#F2ECE3;--ink:#1f2a36;--body:#3d4148;--sub:#655F57;--line:#E2D8CA;--blue:#4A7894;--blue2:#3F6982}
+:root{--bg:#FAF7F2;--alt:#F2ECE3;--ink:#1f2a36;--body:#3d4148;--sub:#655F57;--line:#E2D8CA;--blue:#2A6DB5;--blue2:#235C9A;--btn1:#3580CC;--btn2:#2A6DB5}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--body);font:16px/1.75 "Pretendard Variable",Pretendard,system-ui,sans-serif;word-break:keep-all;overflow-x:clip}
@@ -45,7 +45,7 @@ header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px s
 /* buttons */
 .b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;font:inherit;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--blue);cursor:pointer}
 .b .ic{width:18px;height:18px}
-.b{transition:transform .15s,box-shadow .15s} .b.blue{background:linear-gradient(180deg,var(--blue),var(--blue2));color:#fff;border-color:var(--blue2);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 2px 0 rgba(0,0,0,.18),0 6px 14px rgba(31,42,54,.18)} .b.blue:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 3px 0 rgba(0,0,0,.18),0 10px 20px rgba(31,42,54,.22)} .b:active{transform:translateY(1px)}
+.b{transition:transform .15s,box-shadow .15s} .b.blue{background:linear-gradient(180deg,var(--btn1),var(--btn2));color:#fff;border-color:var(--btn2);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 2px 0 rgba(0,0,0,.18),0 6px 14px rgba(31,42,54,.18)} .b.blue:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 3px 0 rgba(0,0,0,.18),0 10px 20px rgba(31,42,54,.22)} .b:active{transform:translateY(1px)}
 .b.line{background:linear-gradient(180deg,#fff,#F6F2EC);color:var(--blue2);box-shadow:inset 0 1px 0 #fff,0 2px 0 rgba(0,0,0,.06),0 6px 14px rgba(31,42,54,.10)} .b.line:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 #fff,0 3px 0 rgba(0,0,0,.06),0 10px 20px rgba(31,42,54,.14)}
 /* hero */
 .hero{padding:clamp(48px,7vw,84px) 0 clamp(40px,6vw,64px);border-bottom:1px solid var(--line)}
@@ -138,7 +138,7 @@ dialog.lb button{position:absolute;top:6px;right:6px;width:40px;height:40px;bord
 .hero .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero-photo img{width:100%;height:auto;-webkit-mask-image:linear-gradient(to bottom,#000 84%,transparent 100%);mask-image:linear-gradient(to bottom,#000 84%,transparent 100%)}
 .hero-text{padding-top:clamp(24px,4vw,48px)} .hero-photo{padding-top:24px}
-.tagbox{display:flex;align-items:center;gap:10px;color:var(--blue2);font-weight:700;font-size:15px;letter-spacing:-.01em} .tagbox::before{content:'';width:28px;height:2px;background:var(--blue)}
+.tagbox{display:flex;align-items:center;gap:10px;color:var(--blue2);font-weight:700;font-size:15px;letter-spacing:-.01em} .tagbox::before{content:'';width:28px;height:2px;background:var(--btn1)}
 .hero h1{font-size:clamp(28px,3.4vw,42px);font-weight:800;line-height:1.3;letter-spacing:-.035em;margin:20px 0 18px}
 .hero h1 em{font-style:normal;color:var(--blue)}
 .byline{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--sub);max-width:520px;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
