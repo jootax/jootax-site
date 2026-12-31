@@ -133,6 +133,17 @@ dialog.lb button{position:absolute;top:6px;right:6px;width:40px;height:40px;bord
 .total dl{margin:14px 0 8px;border-top:1px solid var(--ink)}
 .total dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .total dt{color:var(--body)} .total dd{margin:0;font-weight:700;color:var(--ink);font-size:18px;white-space:nowrap}
+/* hero v2 */
+.hero{padding:0 0 clamp(40px,6vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero-photo img{width:100%;height:auto;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 100%);mask-image:linear-gradient(to bottom,#000 62%,transparent 100%)}
+.hero-text{padding-top:clamp(24px,4vw,48px)} .hero-photo{padding-top:24px}
+.tagbox{display:inline-block;border:1.5px solid var(--blue2);color:var(--blue2);font-weight:700;font-size:15px;padding:6px 14px}
+.hero h1{font-size:clamp(28px,3.4vw,42px);font-weight:800;line-height:1.3;letter-spacing:-.035em;margin:20px 0 18px}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.byline{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--sub);max-width:520px;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.byline a{color:var(--sub);text-decoration:none}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:0} .hero-photo{margin:0 calc(-1*max(5vw,20px));padding-top:0} .hero-text{padding-top:0;margin-top:-40px;position:relative} .byline{max-width:none}}
 /* footer */
 footer{border-top:1px solid var(--line);padding:32px 0 40px;font-size:13px;color:var(--sub)}
 footer p{margin:0 0 4px;max-width:none}
@@ -170,9 +181,11 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
 <main id="top">
 <section class="hero">
  <div class="wrap">
-  <div>
-   <p class="where">용인 처인구 역북동 · 명지대역 인근</p>
-   <h1>세무사주은영사무소</h1>
+  <div class="hero-photo"><img src="hero.jpg" alt="주은영 세무사" width="900" height="1000"></div>
+  <div class="hero-text">
+   <span class="tagbox">용인 역북동 세무사주은영사무소</span>
+   <h1>사업을 한 적도 없는데<br>세금이 10억 원 나왔습니다<br><em>끝까지 함께 줄였습니다</em></h1>
+   <div class="byline"><span>주은영 세무사</span><a href="https://www.instagram.com/joo.tax">@joo.tax</a></div>
    <p class="lead">숫자는 정확하게, 마음은 편안하게.<br>기장부터 법인세, 상속·증여까지 10년 넘게 일해 온 세무사가 곁에서 직접 챙깁니다.</p>
    <p class="call">상담 전화 <a href="tel:031-339-3012">031-339-3012</a></p>
    <p class="small">월–목 09:00–18:00 · 금 09:00–16:00 · 주말에도 미리 연락 주시면 상담합니다</p>
@@ -181,15 +194,6 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
     <a class="b line" href="https://pf.kakao.com/_xbUcQG/chat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z" fill="currentColor"/></svg>카카오톡 상담</a>
    </div>
    <p class="review">네이버 플레이스에 실제 고객분들이 남겨 주신 리뷰 230건 (2026년 12월 기준) · <a href="https://map.naver.com/p/search/%EC%84%B8%EB%AC%B4%EC%82%AC%EC%A3%BC%EC%9D%80%EC%98%81%EC%82%AC%EB%AC%B4%EC%86%8C" target="_blank" rel="noopener">리뷰 보기</a></p>
-  </div>
-  <div class="office">
-   <table><caption>사무소 안내</caption>
-    <tr><th>대표 세무사</th><td>주은영</td></tr>
-    <tr><th>개업</th><td>2015년 7월, 용인</td></tr>
-    <tr><th>주요 업무</th><td>법인전환, 상속·증여</td></tr>
-    <tr><th>수상</th><td>2025 한국세무사회 공로상<br>2025 용인세무서 표창장</td></tr>
-    <tr><th>위치</th><td>역북동 이마트 맞은편, 베르뉴스퀘어 6층</td></tr>
-   </table>
   </div>
  </div>
 </section>
@@ -366,7 +370,7 @@ footer .links{margin-bottom:12px} footer .links a{margin-right:14px;color:var(--
 </footer>
 
 <nav class="bar" aria-label="빠른 상담"><div class="in">
- <a class="b blue big" href="tel:031-339-3012"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>세무사 직접 상담<small>031-339-3012</small></span></a>
+ <a class="b blue" href="tel:031-339-3012"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>031-339-3012</a>
  <a class="b line" href="https://pf.kakao.com/_xbUcQG/chat">카카오톡</a>
 </div></nav>
 
